@@ -14,7 +14,7 @@ async function callApi() {
 }
 
 // Call API every 10 minute (60000 ms)
-setInterval(callApi, 60000);
+setInterval(callApi, 300000);
 
 // Call immediately on start
 callApi();
